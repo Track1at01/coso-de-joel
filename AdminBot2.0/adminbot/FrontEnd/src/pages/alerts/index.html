@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AdminBot | Alertas</title>
+    <link rel="stylesheet" href="../../shared/css/layout.css">
+    <style>
+        .alert-card {
+            display: flex;
+            gap: 20px;
+            align-items: center;
+            margin-bottom: 15px;
+        }
+
+        .alert-icon {
+            font-size: 1.5rem;
+        }
+
+        .alert-info {
+            flex: 1;
+        }
+
+        .alert-time {
+            font-size: 0.8rem;
+            color: var(--text-secondary);
+        }
+    </style>
+</head>
+
+<body>
+    <div class="app-container">
+        <aside class="sidebar">
+            <div class="sidebar-header">
+                <div class="logo-icon">
+                    <div class="logo-icon">
+                        <div class="loader">
+                            <span class="bar"></span>
+                            <span class="bar"></span>
+                            <span class="bar"></span>
+                        </div>
+                    </div>
+                </div>
+                <h2>AdminBot</h2>
+            </div>
+            <nav class="sidebar-nav">
+                <a href="../dashboard/index.html" class="nav-item">Inicio</a>
+                <a href="../students/index.html" class="nav-item">Estudiantes</a>
+                <a href="../attendance/index.html" class="nav-item">Asistencia</a>
+                <a href="../payments/index.html" class="nav-item">Pagos</a>
+                <a href="../alerts/index.html" class="nav-item active">Notificaciones</a>
+                <a href="../settings/index.html" class="nav-item">Configuración</a>
+            </nav>
+        </aside>
+        <div class="main-layout">
+            <header class="top-header">
+                <h1>Historial de Alertas (WhatsApp)</h1>
+            </header>
+            <main class="content-body">
+                <div class="card alert-card">
+                    <div class="alert-icon">📱</div>
+                    <div class="alert-info">
+                        <strong>Inasistencia: Juan Pérez</strong>
+                        <p>Mensaje enviado a: 300 123 4567</p>
+                    </div>
+                    <div class="alert-time">Hoy, 8:30 AM</div>
+                </div>
+                <div class="card alert-card">
+                    <div class="alert-icon">💰</div>
+                    <div class="alert-info">
+                        <strong>Recordatorio de Pago: Ana García</strong>
+                        <p>Mensaje enviado a: 301 234 5678</p>
+                    </div>
+                    <div class="alert-time">Ayer, 4:15 PM</div>
+                </div>
+            </main>
+        </div>
+    </div>
+</body>
+
+</html>

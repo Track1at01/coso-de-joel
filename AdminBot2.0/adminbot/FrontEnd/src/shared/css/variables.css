@@ -1,0 +1,10 @@
+/* @import './global.css';
+@import './layout.css';
+@import './reset.css';
+@import './variables.css'; */
+
+:root {
+    --background: #e0f2fe;
+    --text: #1e1b2e;
+    --primary: #3b82f6;
+}
